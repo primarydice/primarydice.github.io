@@ -12,7 +12,7 @@
       "name": "KAWASE",
       "slug": "kawase",
       "appId": "app.primarydice.kawase",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "shotsHash": "0312ab08e4c8",
       "ngWords": []
     },
@@ -51,7 +51,7 @@
       "name": "トリップキット",
       "slug": "tripkit",
       "appId": "app.primarydice.tripkit",
-      "version": "1.0.5",
+      "version": "1.0.7",
       "shotsHash": "867bed9a3838",
       "ngWords": [
         "必ず",
@@ -76,8 +76,8 @@
       "name": "SA・PAナビ",
       "slug": "sapanavi",
       "appId": "app.primarydice.sapanavi",
-      "version": "1.0.9",
-      "shotsHash": "55704f6131b6",
+      "version": "1.2.4",
+      "shotsHash": "b0e2b9ed690c",
       "ngWords": [
         "リアルタイム",
         "渋滞情報",
@@ -109,20 +109,30 @@
         "開運",
         "ご利益",
         "人生が変わる"
-      ]
+      ],
+      "shotsHash": "e9d6fb719339"
     },
     {
       "name": "仏壇",
       "slug": "butsudan",
       "appId": "app.primarydice.butsudan",
-      "version": "1.0",
+      "version": "1.1",
       "ngWords": [
         "ご利益",
         "功徳",
         "成仏",
         "供養になる",
         "願いが叶う"
-      ]
+      ],
+      "shotsHash": "71005ed065e0"
+    },
+    {
+      "name": "WORLD CANVAS",
+      "slug": "worldcanvas",
+      "appId": "app.primarydice.worldcanvas",
+      "version": "1.0.0",
+      "ngWords": [],
+      "shotsHash": "991e724f3193"
     }
   ]
 }

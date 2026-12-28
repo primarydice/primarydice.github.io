@@ -90,6 +90,13 @@ $apps = @(
         dir  = 'butsudan\ストア素材\screenshots'
         # 2026-11-28 追加。ストアの1枚絵(スマホの枠と言葉が描き込み済み)なので、サイトでは .card で並べます
         shots = @('1.png','2.png','3.png','4.png')
+    },
+    @{
+        name = 'worldcanvas'
+        icon = 'worldcanvas\store-assets\icon-512.png'
+        dir  = 'worldcanvas\store-assets\screenshots\ja'
+        # 2026-12-28 追加。ストアの1枚絵(スマホの枠と言葉が描き込み済み)なので、サイトでは .card で並べます
+        shots = @('1.png','2.png','3.png','4.png','5.png','6.png')
     }
 )
 
