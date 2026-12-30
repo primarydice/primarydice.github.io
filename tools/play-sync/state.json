@@ -133,6 +133,20 @@
       "version": "1.0.0",
       "ngWords": [],
       "shotsHash": "991e724f3193"
+    },
+    {
+      "name": "WORLD BOTTLE",
+      "slug": "worldbottle",
+      "appId": "app.primarydice.worldbottle",
+      "version": "1.0.0",
+      "ngWords": [
+        "出会い",
+        "恋人",
+        "友達が作れる",
+        "友だちが作れる",
+        "必ず届く"
+      ],
+      "shotsHash": "6f7ac9776d50"
     }
   ]
 }

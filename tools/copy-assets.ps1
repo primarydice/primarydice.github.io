@@ -97,6 +97,13 @@ $apps = @(
         dir  = 'worldcanvas\store-assets\screenshots\ja'
         # 2026-12-28 追加。ストアの1枚絵(スマホの枠と言葉が描き込み済み)なので、サイトでは .card で並べます
         shots = @('1.png','2.png','3.png','4.png','5.png','6.png')
+    },
+    @{
+        name = 'worldbottle'
+        icon = 'worldbottle\store-assets\icon-512.png'
+        dir  = 'worldbottle\store-assets\screenshots\ja'
+        # 2026-12-31 追加。ストアの1枚絵(スマホの枠と言葉が描き込み済み)なので、サイトでは .card で並べます
+        shots = @('1.jpg','2.jpg','3.jpg','4.jpg','5.jpg','6.jpg')
     }
 )
 
